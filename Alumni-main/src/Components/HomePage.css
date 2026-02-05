@@ -1,0 +1,205 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 70px;
+  background-color: #231A6D;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.navbar .nav-links a {
+  margin: 0 20px;
+  font-size: 18px;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+  color: white;
+}
+
+.navbar .login-btn button {
+  padding: 10px 20px;
+  background-color: #A5D8F5;
+  color: #231A6D;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-right: 100px;
+  margin-bottom: 20px;
+  max-width: 100px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar .login-btn button:hover {
+  background-color: #A5D8F5;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #A5D8F5;
+  color: red;
+  border-bottom: 5px solid #231A6D;
+}
+
+.hero-section h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.hero-section .connect-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  background-color: #231A6D;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  width: 190px;
+  border-radius: 5px;
+  max-width: 200px;
+  margin-left: 30px;
+  transition: background-color 0.3s ease;
+  margin: 30px;
+}
+
+.hero-section .connect-btn:hover {
+  background-color: #231A6D;
+}
+
+/* Services Section */
+.services {
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+  text-align: center;
+  padding: 20px 20px;
+  background-color: #ECF0F1;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.service h3 {
+  color: #2C3E50;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Achievements Section */
+.achievements {
+  padding: 60px 20px;
+  background-color: #A5D8F5;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  text-align: center;
+}
+
+.achievement {
+  width: 45%;
+}
+
+.achievement img {
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Success Stories Section */
+.success-stories {
+  padding: 60px 20px;
+  background-color: #231A6D;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: nowrap;  /* Prevent wrapping to the next line */
+}
+
+.success-stories .story {
+  width: 22%;  /* This ensures 4 stories fit in a row */
+  text-align: center;
+}
+
+.success-stories img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.success-stories img:hover {
+  transform: scale(1.1);
+}
+
+.success-stories h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.success-stories p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #BDC3C7;
+}
+
+/* Footer */
+.footer {
+  background-color: #231A6D;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+#achietitle{
+  text-align: center;
+}

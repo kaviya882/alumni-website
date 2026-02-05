@@ -1,0 +1,123 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .profile-container {
+    width: 100%;
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 1px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    
+  }
+  
+  /* Navbar Styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #231A6D;
+    color: white;
+  }
+  
+  .navbar .logo {
+    font-size: 24px;
+  }
+  
+  .navbar .nav-links a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+  }
+  
+  .navbar .nav-links a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+    background-color: #3b4d63;
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+  }
+  
+  .hero-section h1 {
+    margin: 0;
+  }
+  
+  /* Profile Section */
+  .profile-section {
+    margin-top: 20px;
+    width: 1000px;
+    margin-left: 30px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+    max-width: 700px;
+    padding-right: 13px;
+  }
+  
+  label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    margin-left: 0%;
+    max-width: 300px;
+  }
+  
+  input[type='text'],
+  input[type='email'],
+  input[type='number'] {
+    margin-left: 10%;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-width: 300px;
+  }
+  
+  button {
+    padding: 10px 10px;
+    background-color: #A5D8F5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    max-width: 150px;
+    margin-left: 130px;
+  }
+
+  button:hover{
+    background-color: #A5D8F5;
+  }
+  
+  button:disabled {
+    background-color: #ccc;
+  }
+  
+  .error-message {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #231A6D;
+    color: white;
+  }
+  #logoutbutton{
+    margin-left: 160px;
+  }
